@@ -1,0 +1,5 @@
+# Core dependencies (none required for basic usage)
+
+# Optional: For AI-powered analysis
+anthropic>=0.40.0
+openai>=1.0.0
